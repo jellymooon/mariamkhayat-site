@@ -51,7 +51,18 @@
   <div class="wrap">
     <div class="bio-body">
       <p>Mariam makes short animations for other people's projects: awareness films and PSAs, pieces for events, title sequences, and music videos. A selection of that work is below.</p>
-      <p class="commission-cta">To commission a piece, <a href="https://www.linkedin.com/in/mariamkhayat/" target="_blank" rel="noopener">get in touch on LinkedIn</a>.</p>
+      <p class="commission-cta">To commission a piece, get in touch via <a href="https://www.linkedin.com/in/mariamkhayat/" target="_blank" rel="noopener">LinkedIn</a><span id="email-or"></span>.</p>
+      <script>
+        // Email is assembled in the browser so spam bots scanning the page source can't read it.
+        // Fill in the two parts below (e.g. "hello" and "mariamkhayat.com"). Left blank = only LinkedIn shows.
+        (function () {
+          var user = "hello", domain = "mariamkhayat.com";
+          if (!user || !domain) return;
+          var addr = user + "@" + domain;
+          var el = document.getElementById("email-or");
+          el.innerHTML = ' or <a href="mailto:' + addr + '">' + addr + '</a>';
+        })();
+      </script>
     </div>
   </div>
 </section>
@@ -89,9 +100,9 @@
       <div class="film-card">
         <div class="thumb" style="aspect-ratio:16/9;"><img src="UnderwaterScene.jpg" alt="Underwater Scene" style="object-fit:cover;"></div>
         <div class="body">
-          <div class="meta">Ocean conservation · 1:22</div>
+          <div class="meta">Ocean conservation</div>
           <h3>Underwater Scene</h3>
-          <p>An ocean conservation awareness piece and proof of concept, exploring underwater light, movement, and mechanics alongside a story concept.</p>
+          <p>Exploring the magnificent underwater life, and shedding light on how humans are destroying it, in a one-minute video.</p>
           <div class="actions">
             <a href="https://vimeo.com/378950968?fl=ip&fe=ec" target="_blank" rel="noopener">Watch on Vimeo</a>
           </div>
@@ -144,22 +155,38 @@
     <div class="film-grid">
 
       <div class="film-card">
-        <!-- TODO: add an image and a watch link when available -->
-        <div class="thumb placeholder"><span>Title sequence · 2015</span></div>
+        <div class="thumb" style="aspect-ratio:16/9;"><img src="https://i.ytimg.com/vi/eT-weXkrazc/hqdefault.jpg" alt="V for Vendetta title sequence" style="object-fit:cover;"></div>
         <div class="body">
-          <div class="meta">Title sequence · 2015</div>
+          <div class="meta">Spec title sequence · Student work · 2015</div>
           <h3>V for Vendetta</h3>
-          <p>A title sequence for <em>V for Vendetta</em>.</p>
+          <p>An unofficial title sequence for <em>V for Vendetta</em>, made as a personal/school project.</p>
+          <div class="actions">
+            <a href="https://www.youtube.com/watch?v=eT-weXkrazc" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
         </div>
       </div>
 
       <div class="film-card">
-        <!-- TODO: split into two cards with titles/artists, images, and watch links -->
-        <div class="thumb placeholder"><span>Music videos · 2015–2016</span></div>
+        <div class="thumb" style="aspect-ratio:16/9;"><img src="https://i.ytimg.com/vi/iN_afRjCq4g/hqdefault.jpg" alt="My Beautiful Bubble lyric video" style="object-fit:cover;"></div>
         <div class="body">
-          <div class="meta">Music video · 2015–2016</div>
-          <h3>Music Videos</h3>
-          <p>Two music videos.</p>
+          <div class="meta">Lyric video · Student work</div>
+          <h3>My Beautiful Bubble</h3>
+          <div class="ar-sub" style="font-size:0.95rem; color:var(--ink-dim); margin:-4px 0 10px;">فقاعتي الجميلة</div>
+          <div class="actions">
+            <a href="https://www.youtube.com/watch?v=iN_afRjCq4g" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-card">
+        <div class="thumb" style="aspect-ratio:16/9;"><img src="https://i.ytimg.com/vi/NAtbsdfs2EA/hqdefault.jpg" alt="Story of Life, Alfarabi lyric video" style="object-fit:cover;"></div>
+        <div class="body">
+          <div class="meta">Lyric video · Student work</div>
+          <h3>Story of Life, Alfarabi</h3>
+          <div class="ar-sub" style="font-size:0.95rem; color:var(--ink-dim); margin:-4px 0 10px;">قصة الحياة الفارابي</div>
+          <div class="actions">
+            <a href="https://www.youtube.com/watch?v=NAtbsdfs2EA" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
         </div>
       </div>
 
