@@ -700,3 +700,21 @@ ul.compact-list li strong { color: var(--ink); font-weight: 500; }
 .btn.gold:hover { background: var(--gold); color: var(--bg); }
 .btn.coral:hover { background: var(--coral); color: var(--bg); }
 .btn.seagrass:hover { background: var(--seagrass); color: var(--bg); }
+
+/* Keep the name in the top menu on one line on phones */
+.site-nav .name { white-space: nowrap; }
+@media (max-width: 480px) {
+  .site-nav .name { font-size: 1rem; }
+  .site-nav .links { gap: 14px; }
+  .site-nav .links a { font-size: 0.7rem; letter-spacing: 0.04em; }
+}
+@media (max-width: 380px) {
+  .site-nav .name { font-size: 0.92rem; }
+  .site-nav .links { gap: 10px; }
+  .site-nav .links a { font-size: 0.64rem; letter-spacing: 0.02em; }
+}
+
+/* Let footer links wrap on narrow phones */
+footer .socials { flex-wrap: wrap; row-gap: 10px; }
+.site-nav .wrap { gap: 12px; }
+@media (max-width: 340px) { .site-nav .name { font-size: 0.85rem; } .site-nav .links { gap: 8px; } }
